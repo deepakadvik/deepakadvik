@@ -1,12 +1,8 @@
- <h1 align="center">
-  Hi there
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="36px" />, 
-  I am Deepak Kesharwani
+<h1 align="center">
+  Hi there 👋, I'm Deepak Kesharwani
+  <br/>
+  <sub><sup>Specialist Programmer @ Infosys | M.Tech @ NIT Jalandhar</sup></sub>
 </h1>
-
-<h3 align="center">
-  Specialist Programmer @ Infosys | M.Tech @ NIT Jalandhar
-</h3>
 
 <hr/>
 
@@ -19,20 +15,13 @@
 
 <hr/>
 
-<h2 align="center">Database</h2>
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
-
-<hr/>
-
 <h2 align="center">Competitive Programming</h2>
 <p align="center">
   <a href="https://codeforces.com/profile/deepakadvik">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
   </a>
-  <a href="https://leetcode.com/deepakadvik">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  <a href="https://leetcode.com">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
   <a href="https://atcoder.jp/users/deepakadvik">
     <img src="https://img.shields.io/badge/AtCoder-222222?style=for-the-badge&logo=atcoder&logoColor=white"/>
@@ -49,8 +38,11 @@
   <a href="https://www.linkedin.com/in/deepakadvik">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:deepakk.id.25@nitj.ac.in">
+  <a href="mailto:deepakkesharinitj@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://x.com/deepakadvik">
+  <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white"/>
   </a>
 </p>
 
