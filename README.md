@@ -1,12 +1,11 @@
-<h1 align="center">
-Hi there 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="36px" />, 
-I am Deepak Kesharwani
+ <h1 align="center">
+  Hi there
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="36px" />, 
+  I am Deepak Kesharwani
 </h1>
 
 <h3 align="center">
-I am pursuing Master of Technology in Industrial & Data Analytics from Dr B R Ambedkar <br/>
-National Institute of Technology, Jalandhar
+  Specialist Programmer @ Infosys | M.Tech @ NIT Jalandhar
 </h3>
 
 <hr/>
@@ -14,6 +13,7 @@ National Institute of Technology, Jalandhar
 <h2 align="center">Languages</h2>
 <p align="center">
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=black"/>
 </p>
 
@@ -44,13 +44,14 @@ National Institute of Technology, Jalandhar
 
 <hr/>
 
-<h2 align="center">📬 Reach me on 📬 </h2>
+<h2 align="center">📬 Reach me on 📬</h2>
 <p align="center">
   <a href="https://www.linkedin.com/in/deepakadvik">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto: deepakk.id.25@nitj.ac.in">
+  <a href="mailto:deepakk.id.25@nitj.ac.in">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
+
 <hr/>
